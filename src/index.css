@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface: #141219;
+  --color-surface-container-lowest: #0f0d14;
+  --color-surface-container-low: #1c1b21;
+  --color-surface-container: #201f26;
+  --color-surface-container-highest: #36343b;
+  --color-on-surface: #e6e0ea;
+  --color-on-surface-variant: #c9c4d5;
+
+  --color-primary: #cabeff;
+  --color-on-primary: #320e90;
+  --color-primary-container: #947ff6;
+  --color-secondary-container: #4b379d;
+  --color-on-secondary-container: #bcaeff;
+  --color-secondary-fixed: #e6deff;
+}
+
+html,
+body,
+#root {
+
+  background-color: #141219;
+  height: 100dvh;
+  width: 100dvw;
+}
+
+@layer base {
+
+  html,
+  body {
+    overscroll-behavior: none;
+    scrollbar-width: none;
+    box-sizing: border-box;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer utilities {
+
+  /* Skips layout & paint for off-screen sections while preserving scrollbar height */
+  .scroll-defer {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+  }
+
+  /* Isolates repaint boundaries for interactive cards/grids */
+  .paint-isolate {
+    contain: layout style paint;
+  }
+}

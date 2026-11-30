@@ -1,0 +1,56 @@
+import { Show } from "solid-js";
+
+function PillerCard(props) {
+
+    return (
+        < div class={`lg:col-span-${props.card_size} group rounded-lg overflow-hidden bg-surface-container-low flex flex-col justify-between hover:bg-surface-container shadow-xl`} >
+            <div class="p-10 flex flex-col gap-3 z-10 relative">
+                <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-xl bg-surface-container-highest text-primary text-[11px]/4 font-semibold uppercase tracking-widest"
+                        style={{ "background-color": props.tag_color || undefined }}>
+                        {props.tag_primary}
+                    </span>
+                    <span class="text-[11px]/4 font-semibold text-on-surface-variant tracking-widest">
+                        MAISON 01 / 05
+                    </span>
+                </div>
+                <h3 class="font-display text-[32px]/10 font-medium tracking-[-0.01em] uppercase text-on-surface group-hover:text-primary">
+                    {props.title}
+                </h3>
+                <p class="text-base/6 tracking-[0.02em] text-on-surface font-light">
+                    {props.desc_primary}
+                </p>
+                <p class="text-[15px]/6 tracking-[0.01em] text-on-surface-variant max-w-xl">
+                    {props.desc_secondary}
+                </p>
+            </div>
+            <div class="relative h-72 md:h-96 w-full overflow-hidden mt-3">
+                <Show when={props.thumbnal}>
+                    <img
+                        alt="KANI Parcel luxury express courier transit at dusk"
+                        class="w-full h-full object-cover"
+                        src={props.thumbnal}
+                    />
+                </Show>
+                <div class="absolute inset-0 bg-linear-to-t from-surface-container-low via-transparent to-transparent" />
+            </div>
+            <div class="p-10 pt-1.5 flex items-center justify-between z-10">
+                <div class="flex items-center gap-1.5 text-[11px]/4 font-semibold tracking-[0.22em] text-on-surface-variant">
+                    <span>{props.comment}</span>
+                </div>
+                <Show when={props.btn_text && props.btn_url}>
+                    <a
+                        class="inline-flex items-center gap-2 text-on-surface hover:text-primary text-[11px]/4 font-semibold uppercase tracking-widest"
+                        href={props.btn_url} target="_blank"
+                    >
+                        <span>{props.btn_text}</span>
+                        <span class="material-symbols-outlined text-[16px]">
+                            arrow_forward
+                        </span>
+                    </a>
+                </Show>
+            </div>
+        </div >
+    );
+}
+export default PillerCard;
