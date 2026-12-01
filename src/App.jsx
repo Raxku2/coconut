@@ -14,7 +14,14 @@ export default function App() {
 
 
 
-          <Loading fallback={<KaniLogoLoader />}>
+          <Loading fallback={
+            <div class={"w-dvw h-dvh flex justify-center items-center "}>
+
+
+              <KaniLogoLoader />
+            </div>
+
+          }>
             {props.children}
           </Loading>
 

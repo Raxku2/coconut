@@ -19,7 +19,7 @@ function Marque_2(props) {
             aria-hidden={hidden || undefined}
             class="flex shrink-0 items-center gap-10 pr-10 font-display text-xs/4 font-medium uppercase text-on-surface-variant tracking-[3px]"
         >
-            <For each={["KANI GROUP", "MAISON DE DISTINCTION", "VANGUARDIA & SAVOIR-FAIRE", "EST. MMXXIV", "ART • CODE • COUTURE • LOGISTIQUE"]}>
+            <For each={["KANI GROUP", "MAISON DE DISTINCTION", "VANGUARDIA & SAVOIR FAIRE", "EST. MMXXVI", "ART • CODE • COUTURE • LOGISTIQUE"]}>
                 {(titles, index) => (
                     <>
                         <span>{titles}</span>

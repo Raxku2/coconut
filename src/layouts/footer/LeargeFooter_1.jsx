@@ -89,7 +89,7 @@ function LeargeFooter_1() {
                     </p>
                     <div class="flex flex-col md:items-end gap-1.5 shrink-0">
                         <span class="text-[11px]/4 font-semibold tracking-[0.22em] text-on-surface-variant">
-                            © MMXXIV–MMXXVI KANI GROUP. ALL RIGHTS RESERVED.
+                            © MMXXVI–MMXXVI KANI GROUP. ALL RIGHTS RESERVED.
                         </span>
                         <span class="text-[11px]/4 font-semibold text-primary tracking-widest">
                             CRAFTED WITH PRÉCISION & MAESTRÍA

@@ -1,6 +1,7 @@
 import { createSignal, For, Show } from "solid-js";
 import { Marque_1, Marque_2 } from "../../components";
 import Pillers from "../../layouts/band_cads/Pillers";
+import { InquirySection } from "../../layouts/ndex";
 
 
 function Landng() {
@@ -34,10 +35,9 @@ function Landng() {
                         <div class="w-full max-w-[1600px] mx-auto px-5 md:px-16 pt-12 md:pt-20 pb-12 md:pb-20 relative z-10 flex-1 flex flex-col">
                             {/* Top Meta Header */}
                             <div class="flex flex-wrap items-center justify-between gap-3 mb-10">
-                                <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-surface-container-low/80 backdrop-blur-md shadow-sm">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-primary" />
+                                <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-surface-container-low/0 backdrop-blur-md shadow-sm">
                                     <span class="text-[11px]/4 font-semibold uppercase text-on-surface-variant tracking-[0.24em]">
-                                        MAISON KANI GROUP • EST. MMXXIV
+                                        MAISON KANI GROUP • EST. MMXXVI
                                     </span>
                                 </div>
                                 <div class="hidden sm:flex items-center gap-6 text-on-surface-variant text-[11px]/4 font-semibold uppercase tracking-widest">
@@ -126,8 +126,8 @@ function Landng() {
                                 </div>
                                 <p class="text-[15px]/6 tracking-[0.01em] text-on-surface-variant max-w-md">
                                     Every house within KANI Group operates with obsessive
-                                    precision—uniting timeless European minimalism with
-                                    bleeding-edge engineering and modern artistic vision.
+                                    precision, uniting timeless European minimalism with
+                                    bleeding edge engineering and modern artistic vision.
                                 </p>
                             </div>
 
@@ -153,9 +153,9 @@ function Landng() {
                                 </div>
                                 <div class="lg:col-span-7">
                                     <p class="text-lg/7 text-on-surface-variant leading-relaxed">
-                                        True luxury is never loud—it is felt in the drape of a
+                                        True luxury is never loud, it is felt in the drape of a
                                         garment, the elegance of clean architecture, the certainty
-                                        of a white-glove delivery, and the presence of original
+                                        of a white glove delivery, and the presence of original
                                         modern art.
                                     </p>
                                 </div>
@@ -175,7 +175,7 @@ function Landng() {
                                             CANON 01
                                         </span>
                                         <h3 class="font-display text-2xl/8 font-medium uppercase text-on-surface">
-                                            Savoir-Faire & Craft
+                                            Savoir Faire & Craft
                                         </h3>
                                         <p class="text-[15px]/6 tracking-[0.01em] text-on-surface-variant leading-relaxed">
                                             Whether assembling a bespoke IoT module, tailoring a MACHA
@@ -203,14 +203,14 @@ function Landng() {
                                             Vanguardia Técnica
                                         </h3>
                                         <p class="text-[15px]/6 tracking-[0.01em] text-on-surface-variant leading-relaxed">
-                                            We build on bleeding-edge software stacks, embedded
+                                            We build on bleeding edge software stacks, embedded
                                             hardware intelligence, and streamlined
-                                            logistics—positioning our clients and coding fellows years
+                                            logistics positioning our clients and coding fellows years
                                             ahead of the market.
                                         </p>
                                     </div>
                                     <div class="pt-3 text-[11px]/4 font-semibold text-on-surface-variant/80 tracking-wider">
-                                        ETHOS: FUTURE-FORWARD
+                                        ETHOS: FUTURE FORWARD
                                     </div>
                                 </div>
 
@@ -229,7 +229,7 @@ function Landng() {
                                             Estética & Distinción
                                         </h3>
                                         <p class="text-[15px]/6 tracking-[0.01em] text-on-surface-variant leading-relaxed">
-                                            Where rigorous engineering meets high-fashion sensibility.
+                                            Where rigorous engineering meets high fashion sensibility.
                                             Every interface, garment, parcel, and artwork bears the
                                             unmistakable signature of KANI minimalism.
                                         </p>
@@ -242,118 +242,7 @@ function Landng() {
                         </div>
                     </section>
 
-                    {/* DIRECT PRIVATE INQUIRY & ACCESS SECTION */}
-                    <section class="w-full bg-surface py-16 relative" id="petition" ref={PetitionRef}>
-                        <div class="max-w-300 mx-auto px-5 md:px-16">
-                            <div class="p-10 md:p-16 rounded-lg bg-surface-container-low shadow-2xl relative overflow-hidden">
-                                <div class="absolute top-0 right-0 w-96 h-96 bg-primary-container/15 rounded-full blur-3xl pointer-events-none" />
-
-                                <div class="relative z-10 flex flex-col gap-10">
-                                    <div class="flex flex-col gap-1.5">
-                                        <div class="flex items-center gap-2">
-                                            <span class="w-2 h-2 rounded-full bg-primary" />
-                                            <span class="text-[11px]/4 font-semibold uppercase tracking-[0.24em] text-primary">
-                                                CONCIERGE PRIVÉ • DIRECT ACCESS
-                                            </span>
-                                        </div>
-                                        <h2 class="font-display text-[32px]/10 md:text-5xl/14 font-semibold uppercase text-on-surface tracking-tight">
-                                            Commission a Maison, Project, or Private Consultation.
-                                        </h2>
-                                        <p class="text-lg/7 text-on-surface-variant max-w-2xl">
-                                            Connect directly with KANI Group for priority KANI Parcel
-                                            logistics, MACHA private releases, KANI Code Studio IT &
-                                            mentorship, custom KANI Tech hardware, or KANI Art Studio
-                                            commissions.
-                                        </p>
-                                    </div>
-
-                                    {/* Minimalist Private Inquiry Form */}
-                                    <form
-                                        class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end"
-                                        onSubmit={handleSubmit}
-                                    >
-                                        <div class="md:col-span-4 flex flex-col gap-1.5">
-                                            <label class="text-[11px]/4 font-semibold uppercase text-on-surface-variant tracking-wider">
-                                                Patron / Organization
-                                            </label>
-                                            <input
-                                                class="w-full px-6 py-3 rounded-sm bg-surface-container-lowest text-on-surface text-[15px]/6 placeholder:text-on-surface-variant/40 focus:outline-none focus:bg-surface-container"
-                                                onInput={(e) => setPatron(e.currentTarget.value)}
-                                                placeholder="e.g. Atelier Laurent or Your Name"
-                                                required
-                                                type="text"
-                                                value={patron()}
-                                            />
-                                        </div>
-                                        <div class="md:col-span-5 flex flex-col gap-1.5">
-                                            <label class="text-[11px]/4 font-semibold uppercase text-on-surface-variant tracking-wider">
-                                                Direct Contact & Division of Interest
-                                            </label>
-                                            <input
-                                                class="w-full px-6 py-3 rounded-sm bg-surface-container-lowest text-on-surface text-[15px]/6 placeholder:text-on-surface-variant/40 focus:outline-none focus:bg-surface-container"
-                                                onInput={(e) => setContact(e.currentTarget.value)}
-                                                placeholder="concierge@domain.com — KANI Code Studio"
-                                                required
-                                                type="text"
-                                                value={contact()}
-                                            />
-                                        </div>
-                                        <div class="md:col-span-3 flex">
-                                            <button
-                                                class="w-full py-3.5 px-6 rounded-sm bg-primary text-on-primary text-[11px]/4 font-semibold uppercase tracking-widest hover:bg-primary-container shadow-[0_0_24px_rgba(124,102,220,0.35)] flex items-center justify-center gap-2 cursor-pointer"
-                                                type="submit"
-                                            >
-                                                <span>Request Access</span>
-                                                <span class="material-symbols-outlined text-[16px]">
-                                                    verified
-                                                </span>
-                                            </button>
-                                        </div>
-                                    </form>
-
-                                    {/* Reactive Confirmation Notice */}
-                                    <Show when={submitted()}>
-                                        <div class="p-6 rounded-sm bg-surface-container-lowest flex items-center gap-3">
-                                            <span class="material-symbols-outlined text-primary text-[24px]">
-                                                verified_user
-                                            </span>
-                                            <div class="flex flex-col">
-                                                <span class="text-[11px]/4 font-semibold text-primary tracking-widest uppercase">
-                                                    INQUIRY REGISTERED • REF #KANI-2026
-                                                </span>
-                                                <span class="text-[13px]/5 tracking-[0.02em] text-on-surface-variant">
-                                                    Thank you. A dedicated KANI Group concierge will
-                                                    respond to your channel with discretion shortly.
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </Show>
-
-                                    {/* Trust Badges Strip */}
-                                    <div class="flex flex-wrap items-center justify-between gap-3 pt-3 text-[11px]/4 font-semibold text-on-surface-variant/70 tracking-widest">
-                                        <div class="flex items-center gap-2">
-                                            <span class="material-symbols-outlined text-[16px] text-primary">
-                                                vpn_key
-                                            </span>
-                                            <span>DISCREET CLIENT PROTOCOL</span>
-                                        </div>
-                                        <div class="flex items-center gap-2">
-                                            <span class="material-symbols-outlined text-[16px] text-primary">
-                                                account_balance
-                                            </span>
-                                            <span>REGISTERED COMMERCIAL GROUP</span>
-                                        </div>
-                                        <div class="flex items-center gap-2">
-                                            <span class="material-symbols-outlined text-[16px] text-primary">
-                                                verified
-                                            </span>
-                                            <span>BESPOKE END-TO-END EXECUTION</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    <InquirySection ref={PetitionRef} />
                 </div>
             </main>
 
