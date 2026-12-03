@@ -1,22 +1,14 @@
-import { createSignal, For, Show } from "solid-js";
+import { For, Show } from "solid-js";
 import { Marque_1, Marque_2 } from "../../components";
 import Pillers from "../../layouts/band_cads/Pillers";
-import { InquirySection } from "../../layouts/ndex";
+import { CompactFooter, InquirySection } from "../../layouts/ndex";
 
 
 function Landng() {
 
-    const [patron, setPatron] = createSignal("");
-    const [contact, setContact] = createSignal("");
-    const [submitted, setSubmitted] = createSignal(false);
-
     let DivisionRef;
     let PetitionRef;
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        setSubmitted(true);
-    };
     return (
 
         <>
@@ -243,8 +235,11 @@ function Landng() {
                     </section>
 
                     <InquirySection ref={PetitionRef} />
+
+
                 </div>
             </main>
+            <CompactFooter />
 
         </>
     );
