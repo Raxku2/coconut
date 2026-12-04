@@ -1,21 +1,27 @@
+import { useNavigate } from "@solidjs/router";
+import { currentYear } from "../../store";
 
 function LeargeFooter_1() {
+
+    const navigate = useNavigate();
 
     return (
         < footer class="relative z-20 w-full bg-surface-container-lowest py-16" >
             <div class="max-w-[1600px] mx-auto px-5 md:px-16 flex flex-col gap-16">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 items-start">
                     <div class="lg:col-span-2 flex flex-col gap-3">
-                        <div class="flex items-center gap-3">
+                        <button class="flex items-center gap-3 cursor-pointer select-none "
+                            onClick={() => navigate('/')}
+                        >
                             <img
-                                alt="KANI Monogram Crest Logo"
+                                alt="KANI Logo"
                                 class="h-8 w-auto object-contain"
-                                src="https://lh3.googleusercontent.com/aida/ALJJyrB2gmTUbEQ1twLPmER36hLFHVfUzgNPGuaZLlM37FUzCkRzgnZR852oTjaU0gVOGlkQhwMJCXSq4f7bvcN6iSQ6CwEylfC1HBLnf8RzuFF_R_99_SulcFfPwH3q4a6R3IPnn0zNAzDotab5zS7BcpymHOJkepGdxCLVHzI_oirA5GzMwv4Vg99IjvZfvfjlg7cfCxEevvxT3WKbVxYw3murSyqOdlQxMWLlBOIMqZhMQg"
+                                src="/KANI.svg"
                             />
                             <span class="font-display text-2xl/8 font-medium uppercase tracking-wider text-on-surface">
                                 KANI GROUP
                             </span>
-                        </div>
+                        </button>
                         <p class="text-[13px]/5 tracking-[0.02em] text-on-surface-variant max-w-sm">
                             A multidisciplinary maison uniting luxury courier logistics,
                             haute apparel, vanguard IT & coding education, bespoke IoT
@@ -44,16 +50,16 @@ function LeargeFooter_1() {
                             Atelier
                         </span>
                         <div class="flex flex-col gap-1.5 text-[13px]/5 tracking-[0.02em] text-on-surface-variant">
-                            <a class="hover:text-primary" href="#petition">
+                            <a class="hover:text-primary" href="#">
                                 Priority Dispatch
                             </a>
-                            <a class="hover:text-primary" href="#petition">
+                            <a class="hover:text-primary" href="#">
                                 Private Apparel Drops
                             </a>
-                            <a class="hover:text-primary" href="#petition">
+                            <a class="hover:text-primary" href="#">
                                 Software & Mentorship
                             </a>
-                            <a class="hover:text-primary" href="#petition">
+                            <a class="hover:text-primary" href="#">
                                 Art Commissions
                             </a>
                         </div>
@@ -64,17 +70,20 @@ function LeargeFooter_1() {
                             Maison
                         </span>
                         <div class="flex flex-col gap-1.5 text-[13px]/5 tracking-[0.02em] text-on-surface-variant">
-                            <a class="hover:text-primary" href="#">
+                            <a class="hover:text-primary" href="/about">
                                 La Philosophie
                             </a>
                             <a class="hover:text-primary" href="#petition">
                                 Concierge Privé
                             </a>
-                            <a class="hover:text-primary" href="#">
+                            <a class="hover:text-primary" href="/t&c">
                                 Terms of Service
                             </a>
-                            <a class="hover:text-primary" href="#">
+                            <a class="hover:text-primary" href="privacypol">
                                 Privacy Protocol
+                            </a>
+                            <a class="hover:text-primary" href="refundpol">
+                                Refund Protocol
                             </a>
                         </div>
                     </div>
@@ -89,7 +98,7 @@ function LeargeFooter_1() {
                     </p>
                     <div class="flex flex-col md:items-end gap-1.5 shrink-0">
                         <span class="text-[11px]/4 font-semibold tracking-[0.22em] text-on-surface-variant">
-                            © MMXXVI–MMXXVI KANI GROUP. ALL RIGHTS RESERVED.
+                            © MMXXVI–{currentYear.year} KANI GROUP. ALL RIGHTS RESERVED.
                         </span>
                         <span class="text-[11px]/4 font-semibold text-primary tracking-widest">
                             CRAFTED WITH PRÉCISION & MAESTRÍA

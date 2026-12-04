@@ -1,5 +1,7 @@
+import { useNavigate } from "@solidjs/router";
 
 function Header_1() {
+    const navigate = useNavigate();
 
     return (
         <>
@@ -7,13 +9,15 @@ function Header_1() {
             {/* Header */}
             <header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-2xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
                 <div class="h-20 max-w-[1600px] mx-auto px-5 md:px-16 flex items-center justify-between gap-8">
-                    <div class="flex items-center gap-3">
+                    <button class="flex items-center gap-3 cursor-pointer"
+                        onClick={() => navigate("/")}
+                    >
                         <img
                             alt="KANI Monogram Crest Logo"
-                            class="h-8 w-auto object-contain"
-                            src="https://lh3.googleusercontent.com/aida/ALJJyrB2gmTUbEQ1twLPmER36hLFHVfUzgNPGuaZLlM37FUzCkRzgnZR852oTjaU0gVOGlkQhwMJCXSq4f7bvcN6iSQ6CwEylfC1HBLnf8RzuFF_R_99_SulcFfPwH3q4a6R3IPnn0zNAzDotab5zS7BcpymHOJkepGdxCLVHzI_oirA5GzMwv4Vg99IjvZfvfjlg7cfCxEevvxT3WKbVxYw3murSyqOdlQxMWLlBOIMqZhMQg"
+                            class="h-10 w-auto object-contain"
+                            src="/KANI.svg"
                         />
-                        <div class="flex flex-col">
+                        <div class="flex flex-col items-start">
                             <span class="font-display text-2xl font-medium uppercase tracking-wider text-on-surface leading-none">
                                 KANI
                             </span>
@@ -21,9 +25,9 @@ function Header_1() {
                                 MAISON • GROUPE
                             </span>
                         </div>
-                    </div>
+                    </button>
 
-                    <nav class="hidden xl:flex items-center gap-10">
+                    {/* <nav class="hidden xl:flex items-center gap-10">
                         <a
                             aria-current="page"
                             class="uppercase py-1.5 text-primary text-base/6 font-medium tracking-[0.02em]"
@@ -55,9 +59,9 @@ function Header_1() {
                         >
                             Concierge
                         </a>
-                    </nav>
+                    </nav> */}
 
-                    <div class="flex items-center gap-6">
+                    {/* <div class="flex items-center gap-6">
                         <a
                             class="relative inline-flex items-center justify-center px-6 py-1.5 rounded-xl bg-surface-container-low text-on-surface text-[11px]/4 font-semibold tracking-[0.22em] uppercase hover:bg-secondary-container hover:text-on-surface shadow-[0_0_24px_rgba(124,102,220,0.22)] hover:shadow-[0_0_36px_rgba(124,102,220,0.45)]"
                             href="#petition"
@@ -69,7 +73,7 @@ function Header_1() {
                                 person
                             </span>
                         </div>
-                    </div>
+                    </div> */}
                 </div>
             </header>
 
