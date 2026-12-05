@@ -1,18 +1,33 @@
-import { For, Show } from "solid-js";
+import { createMemo, For, Show } from "solid-js";
 import { Marque_1, Marque_2 } from "../../components";
 import Pillers from "../../layouts/band_cads/Pillers";
 import { CompactFooter, InquirySection } from "../../layouts/ndex";
+import { PageSEO } from "../../components/PageSEO";
+import { ikOptimize, SEO_PAGES } from "../../config/seo";
+import { divisionCards } from "../../store";
+
 
 
 function Landng() {
-
     let DivisionRef;
     let PetitionRef;
 
+    const divisionsSchema = createMemo(() => ({
+        "@type": "ItemList",
+        name: "KANI Group — Les Maisons",
+        itemListElement: divisionCards.map((card, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: card.title,
+            description: `${card.desc_primary}. ${card.desc_secondary}`,
+            url: card.btn_url,
+            image: ikOptimize(card.thumbnal, "w-1200,f-auto,q-85"),
+        })),
+    }));
     return (
 
         <>
-            <Marque_2 />
+            <PageSEO {...SEO_PAGES.home} extraSchema={[divisionsSchema()]} />            <Marque_2 />
             {/* Main Content */}
             <main class="relative z-10 w-full bg-transparent min-h-screen *:first:mt-0! *:last:mb-0!">
                 <div class="flex flex-col w-full text-on-surface">
@@ -28,9 +43,9 @@ function Landng() {
                             {/* Top Meta Header */}
                             <div class="flex flex-wrap items-center justify-between gap-3 mb-10">
                                 <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-surface-container-low/0 backdrop-blur-md shadow-sm">
-                                    <span class="text-[11px]/4 font-semibold uppercase text-on-surface-variant tracking-[0.24em]">
+                                    <p class="text-[11px]/4 font-semibold uppercase text-on-surface-variant tracking-[0.24em]">
                                         MAISON KANI GROUP • EST. MMXXVI
-                                    </span>
+                                    </p >
                                 </div>
                                 <div class="hidden sm:flex items-center gap-6 text-on-surface-variant text-[11px]/4 font-semibold uppercase tracking-widest">
                                     <For each={["SAVOIR-FAIRE", "VANGUARDIA", "MAESTRÍA", "PRÉCISION"]}>

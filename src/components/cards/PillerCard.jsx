@@ -1,4 +1,5 @@
 import { Show } from "solid-js";
+import { ikOptimize } from "../../config/seo";
 
 const COL_SPAN_CLASSES = {
     1: "lg:col-span-1",
@@ -14,18 +15,20 @@ const COL_SPAN_CLASSES = {
     11: "lg:col-span-11",
     12: "lg:col-span-12",
 };
-function PillerCard(props) {
 
+function PillerCard(props) {
     return (
-        < div class={`${COL_SPAN_CLASSES[props.card_size] ?? "lg:col-span-12"} group rounded-lg overflow-hidden bg-surface-container-low flex flex-col justify-between hover:bg-surface-container shadow-xl`} >
+        <article class={`${COL_SPAN_CLASSES[props.card_size] ?? "lg:col-span-12"} group rounded-lg overflow-hidden bg-surface-container-low flex flex-col justify-between hover:bg-surface-container shadow-xl`}>
             <div class="p-10 flex flex-col gap-3 z-10 relative">
                 <div class="flex items-center justify-between">
-                    <span class="px-3 py-1 rounded-xl bg-surface-container-highest text-primary text-[11px]/4 font-semibold uppercase tracking-widest"
-                        style={{ "background-color": props.tag_color || undefined }}>
+                    <span
+                        class="px-3 py-1 rounded-xl bg-surface-container-highest text-primary text-[11px]/4 font-semibold uppercase tracking-widest"
+                        style={{ "background-color": props.tag_color || undefined }}
+                    >
                         {props.tag_primary}
                     </span>
                     <span class="text-[11px]/4 font-semibold text-on-surface-variant tracking-widest">
-                        MAISON 01 / 05
+                        MAISON {String(props.index ?? 1).padStart(2, "0")} / {String(props.total ?? 5).padStart(2, "0")}
                     </span>
                 </div>
                 <h3 class="font-display text-[32px]/10 font-medium tracking-[-0.01em] uppercase text-on-surface group-hover:text-primary">
@@ -38,19 +41,23 @@ function PillerCard(props) {
                     {props.desc_secondary}
                 </p>
             </div>
+
             <div class="relative h-72 md:h-96 w-full overflow-hidden mt-3">
                 <Show when={props.thumbnal}>
                     <img
-                        alt="KANI Parcel luxury express courier transit at dusk"
+                        alt={props.alt || `${props.title} — ${props.desc_primary}`}
+                        title={props.title}
                         class="w-full h-full object-cover"
-                        src={props.thumbnal}
+                        src={ikOptimize(props.thumbnal, "w-1200,f-auto,q-85")}
+                        loading={props.index <= 2 ? "eager" : "lazy"}
+                        decoding="async"
                     />
                 </Show>
                 <div class="absolute inset-0 bg-linear-to-t from-surface-container-low via-transparent to-transparent" />
             </div>
+
             <div class="p-10 pt-1.5 flex items-center justify-between z-10">
                 <Show when={props.comment}>
-
                     <div class="flex items-center gap-1.5 text-[11px]/4 font-semibold tracking-[0.22em] text-on-surface-variant">
                         <span>{props.comment}</span>
                     </div>
@@ -58,7 +65,10 @@ function PillerCard(props) {
                 <Show when={props.btn_text && props.btn_url}>
                     <a
                         class="inline-flex items-center gap-2 text-on-surface hover:text-primary text-[11px]/4 font-semibold uppercase tracking-widest"
-                        href={props.btn_url} target="_blank"
+                        href={props.btn_url}
+                        target="_blank"
+                        rel="noopener"
+                        aria-label={`${props.btn_text} — Visit ${props.title}`}
                     >
                         <span>{props.btn_text}</span>
                         <span class="material-symbols-outlined text-[16px]">
@@ -67,7 +77,8 @@ function PillerCard(props) {
                     </a>
                 </Show>
             </div>
-        </div >
+        </article>
     );
 }
+
 export default PillerCard;

@@ -1,4 +1,6 @@
 import { createSignal, onSettled, For } from "solid-js";
+import { SEO_PAGES } from "../../config/seo";
+import { PageSEO } from "../../components/PageSEO";
 
 const TOC_ITEMS = [
     { id: "section-i", numeral: "I.", label: "L’Information Recueillie" },
@@ -230,6 +232,8 @@ function Privacy() {
 
     return (
         <main class="relative z-10 min-h-screen w-full bg-transparent *:first:mt-0! *:last:mb-0! select-text pt-20">
+                        <PageSEO {...SEO_PAGES.privacy} />
+
             <div class="flex w-full flex-col">
                 {/* Editorial Header Section */}
                 <section class="relative mx-auto w-full max-w-[1600px] px-4 pt-12 pb-8 sm:px-6 md:px-12 md:pt-16 md:pb-10 lg:px-16">

@@ -1,6 +1,7 @@
 import { createSignal, createStore, For, onCleanup, Show, snapshot } from "solid-js";
 import { FormField } from "../../components/fields/FormField";
 import KaniLogoLoader from "../../components/loading/KaniLogoLoader";
+import { inquirySubmitHandller } from "../../features/ndex";
 
 const DIVISION_OPTIONS = [
     { value: "parcel", label: "KANI Parcel (Transit & Logistics)" },
@@ -21,7 +22,7 @@ const INITIAL_FORM = {
     name: "",
     email: "",
     division: "parcel",
-    details: "",
+    inquiry: "",
 };
 
 export function InquirySection(props) {
@@ -47,8 +48,9 @@ export function InquirySection(props) {
 
         try {
             // Replace with your actual API call
-            console.log("Inquiry payload:", payload);
-            await new Promise((resolve) => setTimeout(resolve, 1500));
+            // console.log("Inquiry payload:", payload);
+            // await new Promise((resolve) => setTimeout(resolve, 1500));
+            await inquirySubmitHandller(payload);
 
             resetForm();
             setStatus("success");
@@ -153,8 +155,8 @@ export function InquirySection(props) {
                                 placeholder="Briefly outline your requirements or engagement scope..."
                                 required
                                 type="text"
-                                value={form.details}
-                                onValueChange={(val) => setForm((d) => { d.details = val; })}
+                                value={form.inquiry}
+                                onValueChange={(val) => setForm((d) => { d.inquiry = val; })}
                             />
 
                             <div class="md:col-span-3 flex">

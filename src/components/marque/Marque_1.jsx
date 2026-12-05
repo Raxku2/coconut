@@ -41,10 +41,6 @@ function Marque_1() {
         let direction = 1; // 1 = left-to-right, -1 = right-to-left
         let turnAnimation = null;
 
-        console.log(lastScrollY);
-        
-
-        
         function changeDirection(newDirection) {
             if (newDirection === direction) {
                 return;
@@ -62,7 +58,7 @@ function Marque_1() {
             });
         }
 
-        
+
         function handleScroll() {
             const currentScrollY = window.scrollY;
 
@@ -72,7 +68,7 @@ function Marque_1() {
 
             const scrollChange = currentScrollY - lastScrollY;
 
-            
+
             if (Math.abs(scrollChange) < 2) {
                 return;
             }

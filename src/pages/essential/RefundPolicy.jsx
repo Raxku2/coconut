@@ -1,4 +1,6 @@
 import { createSignal, onSettled, For } from "solid-js";
+import { PageSEO } from "../../components/PageSEO";
+import { SEO_PAGES } from "../../config/seo";
 
 const CHARTER_NAV = [
     {
@@ -154,6 +156,8 @@ function RefundPolicy() {
 
     return (
         <main class="relative z-10 min-h-screen w-full bg-transparent font-['Geist',sans-serif] text-[#e6e0ea] antialiased *:first:mt-0! *:last:mb-0! select-text pt-20">
+            <PageSEO {...SEO_PAGES.refund} />
+
             <div class="flex w-full flex-col">
                 {/* Page Header */}
                 <header class="mx-auto flex w-full max-w-[1600px] flex-col gap-5 px-4 pt-12 pb-8 sm:px-6 md:gap-6 md:px-12 md:pt-16 md:pb-10 lg:px-16">

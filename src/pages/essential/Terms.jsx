@@ -1,4 +1,6 @@
 import { createSignal, onSettled, For } from "solid-js";
+import { PageSEO } from "../../components/PageSEO";
+import { SEO_PAGES } from "../../config/seo";
 
 const CHARTER_INDEX = [
     { id: "article-1", number: "01", label: "Article I. Scope & Availability" },
@@ -114,6 +116,7 @@ function Terms() {
 
     return (
         <main class="relative z-10 min-h-screen w-full bg-transparent font-['Geist',sans-serif] text-on-surface antialiased *:first:mt-0! *:last:mb-0! select-text pt-20">
+            <PageSEO {...SEO_PAGES.terms} />
             <div class="flex w-full flex-col">
                 {/* Editorial Header */}
                 <section class="mx-auto w-full max-w-[1600px] px-4 pt-12 pb-8 sm:px-6 md:px-12 md:pt-16 md:pb-10 lg:px-16">
