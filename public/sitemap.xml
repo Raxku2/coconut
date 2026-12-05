@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://kanigroup.top/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/kani/KANI/assets/KANI-PARCEL-Thumbnail.png</image:loc>
+      <image:title>KANI Parcel — White-Glove Express Courier</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/kani/KANI/assets/kani-macha-thumbnail.png</image:loc>
+      <image:title>MACHA — Luxury Apparel &amp; Editorial Merch Maison</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/kani/KANI/assets/kani-code-studio-thumbnail.png</image:loc>
+      <image:title>KANI Code Studio — IT Services &amp; Coding Atelier</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/kani/KANI/assets/kani_art_studio_thumbnail.png</image:loc>
+      <image:title>KANI Art Studio — Contemporary Art &amp; Décor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kanigroup.top/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kanigroup.top/privacypol</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kanigroup.top/t&amp;c</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kanigroup.top/refundpol</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

@@ -1,0 +1,21 @@
+# KANI Group
+
+> KANI Group (Maison KANI) is an independent luxury multi-division enterprise based in West Bengal, India, uniting five specialized houses across white-glove courier logistics, haute apparel, full-stack software engineering, bespoke IoT hardware, and contemporary decorative art.
+
+## Les Maisons (Subdomain Divisions)
+- [KANI Parcel](https://parcel.kanigroup.top): Priority courier logistics and white-glove parcel custody for brands and individuals.
+- [MACHA](https://macha.kanigroup.top): Luxury heavyweight apparel and collector-grade merchandise crafted with minimalist precision.
+- [KANI Code Studio](https://code.kanigroup.top): Bespoke full-stack software, cloud architecture, IT systems, and elite coding mentorship.
+- [KANI Tech](https://tech.kanigroup.top): Hand-assembled IoT devices, custom embedded electronics, and precision hardware.
+- [KANI Art Studio](https://art.kanigroup.top): Contemporary decorative works, sculptural accents, and modern art for refined interiors.
+
+## Maison & Governance
+- [Maison KANI Home](https://kanigroup.top/): Overview of KANI Group, philosophy, and all five divisions.
+- [About KANI Group](https://kanigroup.top/about): Brand story, ethos, and standards of craft.
+- [Privacy & Discretion Charter](https://kanigroup.top/privacypol): Client privacy and data protection policies.
+- [Terms & Conditions](https://kanigroup.top/t&c): Governance and terms of engagement across all KANI houses.
+- [Returns & Refunds Charter](https://kanigroup.top/refundpol): Return, cancellation, and refund standards.
+
+## Contact
+- General & Concierge: care@kanigroup.top
+- Official Domain: https://kanigroup.top
