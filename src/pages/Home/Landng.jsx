@@ -27,7 +27,9 @@ function Landng() {
     return (
 
         <>
-            <PageSEO {...SEO_PAGES.home} extraSchema={[divisionsSchema()]} />            <Marque_2 />
+            <PageSEO {...SEO_PAGES.home} extraSchema={[divisionsSchema()]} />
+
+            <Marque_2 />
             {/* Main Content */}
             <main class="relative z-10 w-full bg-transparent min-h-screen *:first:mt-0! *:last:mb-0!">
                 <div class="flex flex-col w-full text-on-surface">
@@ -62,19 +64,20 @@ function Landng() {
                             </div>
 
                             {/* Hero Statement Grid */}
-                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:flex-1 lg:grid-rows-1">
-                                <div class="lg:col-span-8 flex flex-col gap-6 lg:self-start">
+                            <div class="grid grid-cols-1 grid-rows-[auto_1fr] lg:grid-cols-12 gap-8 flex-1 lg:grid-rows-1">
+
+                                <div class="lg:col-span-8 flex flex-col gap-6 self-start">
                                     <h1 class="font-display text-2xl text-wrap md:text-[80px] uppercase tracking-tight text-on-surface font-extrabold leading-none">
                                         The Architecture of{" "}
                                         <span class="text-transparent bg-clip-text bg-linear-to-r from-on-surface via-primary to-secondary-container">
-                                            Haute Maestría.
+                                            Haute Maîtrise.
                                         </span>
                                     </h1>
                                 </div>
 
-                                <div class="lg:col-span-4 flex flex-col gap-6 lg:self-end">
+                                <div class="lg:col-span-4 flex flex-col gap-6 self-end">
                                     <p class="text-lg/7 text-on-surface-variant leading-relaxed">
-                                        KANI Group is not a conventional enterprise; it is a modern
+                                        KANI Group is not a conventional enterprise. it is a modern
                                         maison of enduring distinction. Uniting five independent
                                         houses across luxury courier logistics, haute apparel,
                                         vanguard IT & coding mastery, bespoke IoT electronics, and
