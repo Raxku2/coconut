@@ -232,7 +232,7 @@ function Privacy() {
 
     return (
         <main class="relative z-10 min-h-screen w-full bg-transparent *:first:mt-0! *:last:mb-0! select-text pt-20">
-                        <PageSEO {...SEO_PAGES.privacy} />
+            <PageSEO {...SEO_PAGES.privacy} />
 
             <div class="flex w-full flex-col">
                 {/* Editorial Header Section */}
@@ -365,7 +365,7 @@ function Privacy() {
                                     </For>
                                 </nav>
 
-                                <div class="mt-6 flex flex-col gap-1.5 rounded bg-[#201f26]/50 p-3.5">
+                                {/* <div class="mt-6 flex flex-col gap-1.5 rounded bg-[#201f26]/50 p-3.5">
                                     <span class="text-[11px] font-semibold tracking-[0.22em] text-[#cabeff] uppercase">
                                         Designated Custodian
                                     </span>
@@ -378,8 +378,39 @@ function Privacy() {
                                     >
                                         care@kanigroup.top
                                     </a>
+                                </div> */}
+                            </div>
+
+
+                            {/* Concierge Desk Card (Desktop) */}
+                            <div class="relative flex flex-col gap-5 overflow-hidden rounded-lg bg-[#1c1b21]/90 p-6 shadow-xl backdrop-blur-xl">
+                                <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#cabeff]/10 via-transparent to-transparent" />
+                                <div class="relative z-10 flex flex-col gap-3">
+                                    <div class="flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-[18px] text-[#cabeff]">
+                                            concierge
+                                        </span>
+                                        <span class="text-[11px] font-semibold tracking-[0.22em] text-[#cabeff] uppercase">
+                                            Concierge Desk
+                                        </span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed tracking-[0.02em] text-[#c9c4d5]">
+                                        For return requests, unboxing reviews, or refund questions,
+                                        reach out to our concierge desk directly.
+                                    </p>
+                                    <a
+                                        href="mailto:care@kanigroup.top"
+                                        class="mt-1 inline-flex items-center justify-center gap-2 rounded bg-[#4b379d] px-6 py-3 text-xs font-medium tracking-wider text-[#bcaeff] shadow-md transition-all duration-300 hover:bg-[#cabeff] hover:text-[#320e90]"
+                                    >
+                                        <span class="material-symbols-outlined text-[16px]">
+                                            mail
+                                        </span>
+                                        <span>care@kanigroup.top</span>
+                                    </a>
                                 </div>
                             </div>
+
+
                         </aside>
 
                         {/* Scrollable Editorial Reading Column */}

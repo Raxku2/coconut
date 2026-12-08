@@ -241,8 +241,39 @@ function Terms() {
                                 </nav>
                             </div>
 
+
                             {/* Concierge Desk Card (Desktop) */}
-                            <div class="relative overflow-hidden rounded-lg bg-[#201f26] p-6 shadow-xl">
+                            <div class="relative flex flex-col gap-5 overflow-hidden rounded-lg bg-[#1c1b21]/90 p-6 shadow-xl backdrop-blur-xl">
+                                <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#cabeff]/10 via-transparent to-transparent" />
+                                <div class="relative z-10 flex flex-col gap-3">
+                                    <div class="flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-[18px] text-[#cabeff]">
+                                            concierge
+                                        </span>
+                                        <span class="text-[11px] font-semibold tracking-[0.22em] text-[#cabeff] uppercase">
+                                            Concierge Desk
+                                        </span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed tracking-[0.02em] text-[#c9c4d5]">
+                                        For return requests, unboxing reviews, or refund questions,
+                                        reach out to our concierge desk directly.
+                                    </p>
+                                    <a
+                                        href="mailto:care@kanigroup.top"
+                                        class="mt-1 inline-flex items-center justify-center gap-2 rounded bg-[#4b379d] px-6 py-3 text-xs font-medium tracking-wider text-[#bcaeff] shadow-md transition-all duration-300 hover:bg-[#cabeff] hover:text-[#320e90]"
+                                    >
+                                        <span class="material-symbols-outlined text-[16px]">
+                                            mail
+                                        </span>
+                                        <span>care@kanigroup.top</span>
+                                    </a>
+                                </div>
+                            </div>
+
+
+
+                            {/* Concierge Desk Card (Desktop) */}
+                            {/* <div class="relative overflow-hidden rounded-lg bg-[#201f26] p-6 shadow-xl">
                                 <div class="pointer-events-none absolute -top-12 -right-12 h-32 w-32 rounded-full bg-[#4b379d]/25 blur-2xl" />
                                 <div class="relative z-10 flex flex-col gap-3">
                                     <div class="flex items-center gap-2">
@@ -270,7 +301,11 @@ function Terms() {
                                         </span>
                                     </a>
                                 </div>
-                            </div>
+                            </div> */}
+
+
+
+
                         </aside>
 
                         {/* Scrollable Right Main Column */}
